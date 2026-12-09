@@ -1,0 +1,493 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050914">
+
+    <title>Luis Cerna | Desarrollador de Software</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- VIDEO DE FONDO -->
+    <div class="background">
+        <video autoplay muted loop playsinline>
+            <source src="assets/videos/background.mp4" type="video/mp4">
+        </video>
+        <div class="background-overlay"></div>
+    </div>
+
+    <!-- PARTICULAS -->
+    <canvas id="particles"></canvas>
+
+    <!-- NAVEGACION -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">PORTAFOLIO<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Inicio</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#certificates">Certificados</a></li>
+                <li><a href="#stack">Tech Stack</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="home" class="hero section">
+
+            <div class="hero-content reveal">
+                <span class="eyebrow">
+                    <span class="status-dot"></span>
+                    DISPONIBLE PARA NUEVOS PROYECTOS
+                </span>
+
+                <h1>
+                    Hola, soy <span class="gradient-text">Luis Cerna</span>
+                    <br>
+                    <span class="hero-subtitle">Desarrollador de Software</span>
+                </h1>
+
+                <p>
+                    Transformo ideas en experiencias digitales,
+                    creando soluciones tecnológicas modernas,
+                    funcionales y atractivas.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Ver proyectos ↗
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contactarme
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a class="social-icon" href="https://github.com/Luis250796" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.04-1.15 3.04-1.15.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3.01 0 4.29-2.61 5.23-5.1 5.5.4.35.75 1.03.75 2.08v3.1c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+                    </a>
+                    <a class="social-icon" href="https://www.linkedin.com/in/luis-cerna-bances-aab158194/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6ZM3.7 8.5h3v11h-3v-11Zm4.9 0h2.9V10h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6v6.46h-3v-5.73c0-1.37-.02-3.12-1.9-3.12-1.9 0-2.19 1.48-2.19 3.02v5.83h-3v-11Z"/></svg>
+                    </a>
+                    <a class="social-icon" href="https://web.facebook.com/luis.cerna.94?locale=es_LA" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 21v-8.2h2.8l.42-3.2H13.4V7.55c0-.93.26-1.56 1.6-1.56h1.7V3.13c-.3-.04-1.3-.13-2.48-.13-2.45 0-4.12 1.49-4.12 4.23V9.6H7.34v3.2h2.76V21h3.3Z"/></svg>
+                    </a>
+                    <a class="social-icon" href="https://www.instagram.com/luis250796/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect class="icon-outline" x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle class="icon-outline" cx="12" cy="12" r="4.1"/><circle cx="17.7" cy="6.6" r="1.1"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- FOTOCHECK -->
+            <div class="badge-container reveal">
+                <svg class="badge-lanyard" viewBox="0 0 290 120" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="lanyardGradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0" stop-color="#00d9ff"></stop>
+                            <stop offset="0.5" stop-color="#168cff"></stop>
+                            <stop offset="1" stop-color="#526dff"></stop>
+                        </linearGradient>
+                    </defs>
+                    <path class="lanyard-shadow lanyard-path" d="M145 8 C157 14 133 20 145 26 C157 32 133 38 145 44 C157 50 133 56 145 62"></path>
+                    <path class="lanyard-band lanyard-path" d="M145 8 C157 14 133 20 145 26 C157 32 133 38 145 44 C157 50 133 56 145 62"></path>
+                    <path class="lanyard-highlight lanyard-path" d="M145 8 C157 14 133 20 145 26 C157 32 133 38 145 44 C157 50 133 56 145 62"></path>
+                    <path class="lanyard-rib lanyard-path" d="M145 8 C157 14 133 20 145 26 C157 32 133 38 145 44 C157 50 133 56 145 62"></path>
+                    <circle class="lanyard-anchor" cx="145" cy="7" r="8"></circle>
+                    <circle class="lanyard-anchor-center" cx="145" cy="7" r="2.5"></circle>
+                </svg>
+
+                <div class="id-card tilt-card">
+
+                    <div class="id-top">
+                        <span>PERSONAL ID</span>
+                        <span class="id-indicator">● ACTIVE</span>
+                    </div>
+
+                    <div class="id-photo">
+                        <img src="assets/images/perfil-fotochek.jpg" alt="Fotografía de Luis Cerna">
+                    </div>
+
+                    <div class="id-information">
+                        <span class="id-label">FULL NAME</span>
+                        <h2>Luis Cerna</h2>
+
+                        <span class="id-label">SPECIALIZATION</span>
+                        <p>Software Developer</p>
+                    </div>
+
+                    <div class="id-glare"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SOBRE MI -->
+        <section id="about" class="section content-section">
+
+            <div class="section-heading reveal">
+                <h2>Sobre <span class="gradient-text">mí</span></h2>
+                <p>Conoce un poco más sobre mi perfil profesional.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="profile-card glow-card reveal">
+                    <div class="reveal-photo" id="revealPhoto">
+                        <img class="normal-photo"
+                             src="assets/images/perfil.jpg"
+                             alt="Fotografía personal">
+
+                        <img class="spider-photo"
+                             src="assets/images/spiderman.jpg"
+                             alt="Fotografía alternativa">
+                    </div>
+                </div>
+
+                <div class="about-information reveal">
+                    <span class="section-label">¿QUIÉN SOY?</span>
+
+                    <h3>Egresado de Ingeniería en Computación e Informática.</h3>
+
+                    <p>
+                        Soy egresado de la Universidad Nacional Pedro Ruiz Gallo,
+                        en Lambayeque, Perú. Tengo conocimientos básicos de desarrollo
+                        web y bases de datos, que aplico en proyectos prácticos como
+                        Fidelit, Reforza Home y Productora V&amp;T.
+                    </p>
+
+                    <p>
+                        Mi experiencia en atención al cliente y ventas complementa
+                        mi perfil técnico. Me caracterizo por ser responsable,
+                        puntual y proactivo, con disposición para aprender y trabajar en equipo.
+                    </p>
+
+                    <p>
+                        Continúo aprendiendo y fortaleciendo mis habilidades para
+                        aportar a nuevos proyectos y seguir creciendo profesionalmente.
+                    </p>
+
+                    <div class="stats-grid">
+                        <div class="stat-card glow-card">
+                            <strong>+05</strong>
+                            <span>Proyectos</span>
+                        </div>
+
+                        <div class="stat-card glow-card">
+                            <strong>+05</strong>
+                            <span>Tecnologías</span>
+                        </div>
+
+                        <div class="stat-card glow-card">
+                            <strong>100%</strong>
+                            <span>Aprendizaje</span>
+                        </div>
+                    </div>
+
+                    <a href="assets/CV-Luis-Cerna.pdf"
+                       class="btn btn-primary"
+                       download="CV-Luis-Cerna.pdf">
+                        Descargar CV ↓
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="projects" class="section content-section">
+
+            <div class="section-heading reveal">
+                <h2>Mis <span class="gradient-text">proyectos</span></h2>
+                <p>Algunos trabajos y desarrollos que he realizado.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card glow-card reveal">
+                    <div class="project-image">
+                        <img src="assets/images/proyectos/proyecto-fidelit.jpg"
+                             alt="Inicio de sesión de Fidelit, plataforma de fidelización para restaurantes">
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-category">SAAS · FIDELIZACIÓN DIGITAL</span>
+                        <h3>Fidelit</h3>
+                        <p>Plataforma web de fidelización digital para restaurantes, con un panel de administración, envío de correos y almacenamiento externo.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <span class="project-category integration-label">INTEGRACIONES</span>
+                        <div class="tags integration-tags">
+                            <span>Resend · Email API</span>
+                            <span>Cloudflare R2 · Storage API</span>
+                        </div>
+                        <a href="https://fidelit.it.com" class="project-link"
+                           target="_blank" rel="noopener noreferrer">Ver proyecto ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-card glow-card reveal">
+                    <div class="project-image">
+                        <img src="assets/images/proyectos/proyecto-reforzahome.jpg"
+                             alt="Trabajos de reforma integral realizados por Reforza Home">
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-category">SITIO WEB · REFORMAS</span>
+                        <h3>Reforza Home</h3>
+                        <p>Sitio web para una empresa de reformas integrales, con información sobre sus servicios y proyectos de renovación.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://reforzahome.com" class="project-link"
+                           target="_blank" rel="noopener noreferrer">Ver proyecto ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-card glow-card reveal">
+                    <div class="project-image">
+                        <img src="assets/images/proyectos/proyecto-productoravt.jpg"
+                             alt="Sitio web de Productora V&T para eventos y celebraciones">
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-category">SITIO WEB · EVENTOS</span>
+                        <h3>Productora V&amp;T</h3>
+                        <p>Sitio web de una productora de eventos en Chiclayo, con información sobre sus salones y celebraciones.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://productoravt.com" class="project-link"
+                           target="_blank" rel="noopener noreferrer">Ver proyecto ↗</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CERTIFICADOS -->
+        <section id="certificates" class="section content-section">
+
+            <div class="section-heading reveal">
+                <h2>Mis <span class="gradient-text">certificados</span></h2>
+                <p>Experiencia laboral y participación en proyectos académicos.</p>
+            </div>
+
+            <div class="certificates-grid">
+
+                <div class="certificate-card glow-card reveal">
+                    <img src="assets/images/certificados/c-cineplanet.png"
+                         alt="Certificado de trabajo de Cineplanet">
+                    <div>
+                        <h3>Certificado de trabajo</h3>
+                        <p>Cineplanet Chiclayo · Auxiliar de servicio · 2016–2017</p>
+                    </div>
+                </div>
+
+                <div class="certificate-card glow-card reveal">
+                    <img src="assets/images/certificados/c-ripley.png"
+                         alt="Certificado de trabajo de Ripley">
+                    <div>
+                        <h3>Certificado de trabajo</h3>
+                        <p>Ripley S.A. · Asistente de ventas Part Time · 2019–2020</p>
+                    </div>
+                </div>
+
+                <div class="certificate-card glow-card reveal">
+                    <img src="assets/images/certificados/c-inei.png"
+                         alt="Constancia de participación del INEI como aplicador">
+                    <div>
+                        <h3>Constancia de participación · Aplicador</h3>
+                        <p>Evaluación Censal de Estudiantes 2018 · Lambayeque</p>
+                    </div>
+                </div>
+
+                <div class="certificate-card glow-card reveal">
+                    <img src="assets/images/certificados/c-ponencia.png"
+                         alt="Certificado de ponente en el congreso ICSC-CITIES 2026">
+                    <div>
+                        <h3>Ponente · ICSC-CITIES 2026</h3>
+                        <p>Presentación de un artículo sobre traducción en tiempo real de la Lengua de Señas Peruana mediante modelos de machine learning.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TECH STACK -->
+        <section id="stack" class="section content-section">
+
+            <div class="section-heading reveal">
+                <h2>Tech <span class="gradient-text">Stack</span></h2>
+                <p>Herramientas y tecnologías con las que trabajo.</p>
+            </div>
+
+            <div class="stack-filters" id="stackFilters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="database">Bases de datos</button>
+                <button class="filter-btn" data-filter="tools">Herramientas</button>
+                <button class="filter-btn" data-filter="services">Servicios / APIs</button>
+            </div>
+
+            <div class="stack-grid">
+
+                <div class="tech-card glow-card reveal" data-category="frontend">
+                    <span class="tech-icon">🌐</span>
+                    <h3>HTML5</h3>
+                    <span>Frontend</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="frontend">
+                    <span class="tech-icon">🎨</span>
+                    <h3>CSS3</h3>
+                    <span>Frontend</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="frontend">
+                    <span class="tech-icon">⚡</span>
+                    <h3>JavaScript</h3>
+                    <span>Frontend</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="backend">
+                    <span class="tech-icon">🐘</span>
+                    <h3>PHP</h3>
+                    <span>Backend</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="backend">
+                    <span class="tech-icon">🐍</span>
+                    <h3>Python</h3>
+                    <span>Backend</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="database">
+                    <span class="tech-icon">🗄️</span>
+                    <h3>MySQL</h3>
+                    <span>Database</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="database">
+                    <span class="tech-icon">💾</span>
+                    <h3>SQL Server</h3>
+                    <span>Database</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="tools">
+                    <span class="tech-icon">💻</span>
+                    <h3>VS Code</h3>
+                    <span>Tools</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="tools">
+                    <span class="tech-icon">🐙</span>
+                    <h3>GitHub</h3>
+                    <span>Tools</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="services">
+                    <span class="tech-icon">📧</span>
+                    <h3>Resend</h3>
+                    <span>Email API</span>
+                </div>
+
+                <div class="tech-card glow-card reveal" data-category="services">
+                    <span class="tech-icon">☁️</span>
+                    <h3>Cloudflare R2</h3>
+                    <span>Object Storage API</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contact" class="section content-section">
+
+            <div class="section-heading reveal">
+                <h2>Hablemos de <span class="gradient-text">ideas</span></h2>
+                <p>¿Tienes un proyecto en mente? Me gustaría conocerlo.</p>
+            </div>
+
+            <div class="contact-card glow-card reveal">
+
+                <form id="contactForm">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Tu nombre" required>
+                        <input type="email" name="email" placeholder="Tu correo electrónico" required>
+                    </div>
+
+                    <input type="text" name="subject" placeholder="Asunto" required>
+
+                    <textarea name="message" rows="6"
+                              placeholder="Cuéntame sobre tu proyecto..."
+                              required></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Enviar mensaje ↗
+                    </button>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Diseñado y desarrollado con pasión por Luis Cerna</p>
+        <a href="#home">Volver arriba ↑</a>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/51998155435" target="_blank"
+       rel="noopener noreferrer" aria-label="Contactar a Luis Cerna por WhatsApp"
+       title="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 3.2A12.6 12.6 0 0 0 5.2 22.3L3.5 28.7l6.6-1.7A12.6 12.6 0 1 0 16 3.2Z"></path>
+            <path d="M12 10.2c-.3-.7-.7-.7-1-.7h-.8c-.3 0-.8.1-1.2.6-.4.5-1.5 1.5-1.5 3.6s1.5 4.1 1.7 4.4c.2.3 2.9 4.6 7.1 6.2 3.5 1.4 4.2 1.1 5 .9.8-.1 2.6-1.1 2.9-2.2.4-1.1.4-2 .2-2.2-.1-.2-.4-.3-.8-.5l-2.8-1.3c-.4-.1-.7-.2-1 .2-.3.4-1.1 1.3-1.4 1.6-.3.3-.5.3-.9.1-.4-.2-1.7-.6-3.3-2-1.2-1.1-2-2.4-2.3-2.8-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7L12 10.2Z"></path>
+        </svg>
+    </a>
+
+    <!-- VISOR DE IMAGEN -->
+    <div class="lightbox" id="lightbox" role="dialog"
+         aria-modal="true" aria-label="Vista ampliada">
+        <button class="lightbox-close" id="lightboxClose"
+                aria-label="Cerrar">×</button>
+        <img id="lightboxImage" src="" alt="Imagen ampliada">
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/interactions.js"></script>
+    <script src="js/animations.js"></script>
+
+</body>
+</html>

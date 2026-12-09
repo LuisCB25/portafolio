@@ -1,0 +1,60 @@
+
+/* Luz que recorre los bordes */
+@keyframes border-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Aparición progresiva */
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Flotación del fotocheck */
+.badge-container {
+    animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -12px;
+    }
+}
+
+/* Entrada de las tarjetas */
+.project-card,
+.tech-card,
+.certificate-card {
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Resplandor del punto de disponibilidad */
+.status-dot {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 5px #00e69b;
+    }
+    50% {
+        box-shadow: 0 0 18px #00e69b;
+    }
+}
